@@ -1,0 +1,16 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+
+# Generated outputs
+a-share-sepa-strategy/Tushare_A股_港股通_SEPA正式样表.xlsx
+a-share-sepa-strategy/SEPA交易前闸门_Top10复核.xlsx
+a-share-sepa-strategy/全A_SEPA候选_每日筛选.xlsx
+
+# Local caches
+.python_deps/
+*.log
